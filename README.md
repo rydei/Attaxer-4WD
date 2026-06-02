@@ -1,7 +1,6 @@
-# ⚽ Attax-Defax 4WD Robo-Football
+# ⚽ Attax-4WD Robo-Football
 
-A high-performance dual-robot system designed for competitive play. **Attax** leads the offense with speed, while **Defax** secures the pitch with heavy-duty defense.
-
+A high-performance dual-robot system designed for competitive play. **Attax** leads the offense with speed.
 ## ⚙️ Hardware Specifications
 
 | Component | Specification | Details |
@@ -56,7 +55,6 @@ The system uses two BTS7960 drivers to split control between the left and right 
 /
 ├── README.md
 ├── attax-er.ino
-└── defax-er.ino
 ```
 
 ### **Getting Started**
