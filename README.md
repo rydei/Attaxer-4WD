@@ -29,15 +29,16 @@ The system uses two BTS7960 drivers to split control between the left and right 
 | **GPIO 12** | Board 2 (Right) | R_EN | Right Enable |
 | **GPIO 13** | Board 2 (Right) | L_EN | Left Enable |
 
-<img width="1318" height="795" alt="Screenshot 2026-05-10 201602" src="https://github.com/user-attachments/assets/a5fc64c6-eb28-4c4e-8e60-6817a9f7a80b" />
+<img width="1318" height="795" alt="590111437-a5fc64c6-eb28-4c4e-8e60-6817a9f7a80b" src="https://github.com/user-attachments/assets/064b4942-dbf9-46d0-b672-0ba0d3764d37" />
 
 
-
-**⚠️ Note:** Ensure all Grounds (GND) are common across the ESP32, both BTS7960 boards, and the Buck Converter.
+**⚠️ Note:** Ensure all Grounds (GND) are c
+ommon across the ESP32, both BTS7960 boards, and the Buck Converter.
 
 ---
 
 ## 🔋 Power Distribution
+
 
 | Connection | Path | Target |
 | :--- | :--- | :--- |
@@ -64,18 +65,18 @@ The system uses two BTS7960 drivers to split control between the left and right 
 ## Project Photos
 1. **Place all the motors in the Chassis**
 
-<img width="1600" height="1541" alt="WhatsApp Image 2026-05-10 at 10 41 14 PM (2)" src="https://github.com/user-attachments/assets/2265e20e-d65d-4b39-a249-344bc84a1887" />
+<img width="1600" height="1541" alt="590125646-2265e20e-d65d-4b39-a249-344bc84a1887" src="https://github.com/user-attachments/assets/e07bc93d-0480-4647-95ae-5ee6c91fc75e" />
 
 2. **Place all the Components**
 
-<img width="1600" height="958" alt="WhatsApp Image 2026-05-10 at 10 41 14 PM" src="https://github.com/user-attachments/assets/243ebd4c-6a2e-4900-8f76-f82f3d7d7b9f" />
+<img width="1600" height="958" alt="590125693-243ebd4c-6a2e-4900-8f76-f82f3d7d7b9f" src="https://github.com/user-attachments/assets/7b4a4194-65cd-4b0e-b95a-66bff0cf8d0b" />
 
 3. **Connect all the Wires by Following the Guide**
 
-<img width="975" height="1588" alt="WhatsApp Image 2026-05-10 at 10 41 13 PM" src="https://github.com/user-attachments/assets/05587dc5-4a05-428f-83fb-dab2ac88019e" />
+<img width="975" height="1588" alt="590125754-05587dc5-4a05-428f-83fb-dab2ac88019e" src="https://github.com/user-attachments/assets/e9e9fe7d-c77c-4c9c-9cad-e7b46e548b88" />
 
 ### *Behind the Scenes*
 ---
-~<img width="1600" height="900" alt="WhatsApp Image 2026-05-10 at 10 41 15 PM" src="https://github.com/user-attachments/assets/bbf1fc48-a087-40a1-9639-e99ce710c286" />
+~<img width="1600" height="900" alt="590125813-bbf1fc48-a087-40a1-9639-e99ce710c286" src="https://github.com/user-attachments/assets/bd7bac05-2297-43c6-a102-f87603d03531" />
 ---
-~<img width="1600" height="900" alt="WhatsApp Image 2026-05-10 at 10 41 15 PM (1)" src="https://github.com/user-attachments/assets/765ed4e6-b92d-4a69-a53e-7c69a04ad477" />
+~<img width="1600" height="900" alt="590125819-765ed4e6-b92d-4a69-a53e-7c69a04ad477" src="https://github.com/user-attachments/assets/4dae0263-90e9-4059-8ceb-c74502f3bcd4" />
