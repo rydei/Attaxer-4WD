@@ -14,7 +14,7 @@ A bluetooth-controlled car for robo-football!
 
 ---
 
-## 🔌 Wiring Pinout (ESP32 to BTS7960)
+## Wiring Pinout (ESP32 to BTS7960)
 
 The system uses two BTS7960 drivers to split control between the left and right sides of the chassis.
 
