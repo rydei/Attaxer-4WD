@@ -1,4 +1,4 @@
-# ⚽ Attax-4WD Robo-Football
+# Attax-4WD
 
 A high-performance dual-robot system designed for competitive play. **Attax** leads the offense with speed.
 ## ⚙️ Hardware Specifications
